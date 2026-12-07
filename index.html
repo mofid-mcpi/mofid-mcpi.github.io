@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="fa" dir="rtl" data-theme="light">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer"><meta name="robots" content="noindex,nofollow">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://accounts.google.com/gsi/client; style-src 'self' 'unsafe-inline' https://accounts.google.com/gsi/style; img-src 'self' data:; font-src 'self'; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://sheets.googleapis.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>میز کار MCPI | بک‌آفیس مفید</title>
+<link rel="stylesheet" href="styles.css">
+<script defer src="vendor/supabase.js"></script><script defer src="config.js"></script><script defer src="app.js"></script><script defer src="features.js"></script><script defer src="detail.js"></script><script defer src="io.js"></script>
+</head>
+<body>
+<header class="topbar">
+ <a class="brand" href="./" aria-label="صفحهٔ اول میز کار"><span class="mark" aria-hidden="true"><svg viewBox="0 0 36 36" fill="none"><path d="m6 25 8-14 5 9 4-7 7 12H6Z" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"/><path d="M9 29h18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></span><span><strong>بک‌آفیس مفید</strong><small>میز کار تیمی MCPI</small></span></a>
+ <div class="top-actions"><button id="theme" type="button" class="btn icon" aria-label="تغییر حالت روشن و تیره">◐</button><button id="logout" type="button" class="btn ghost" hidden>خروج</button></div>
+</header>
+<main id="gate" class="gate">
+ <div class="intro"><div class="eyebrow"><span class="dot"></span> فضای داخلی تیم · MCPI</div><h1>از هدف فصل<br>تا کار امروز<span class="accent">.</span></h1><p>هدف‌ها، کارهای هر اسپرینت و مستندات تیم را در یک جا دنبال کنید.</p><div class="intro-tags"><span>OKR</span><span>اسپرینت و بک‌لاگ</span><span>گزارش و بازخورد</span></div><div class="graphic" aria-hidden="true"><i></i><i></i><i></i><b></b></div></div>
+ <section id="gate-card" class="auth card" aria-labelledby="gate-title"><p class="kicker">پنل داخلی · ورود امن</p><h2 id="gate-title">ورود به میز کار</h2><p id="gate-hint" class="muted">با نام کاربری سازمانی وارد شوید.</p><div id="auth-notice" class="notice" role="status" hidden></div>
+ <form id="auth-form"><label id="user-label">نام کاربری<input name="user" dir="ltr" autocomplete="username" placeholder="M.Haeri" required></label><label id="pass-label">رمز عبور<input name="password" type="password" dir="ltr" autocomplete="current-password" required></label><label id="confirm-label" hidden>تکرار رمز جدید<input name="confirm" type="password" dir="ltr" autocomplete="new-password"></label><button id="auth-submit" class="btn primary" type="submit">ورود به پنل</button></form><button class="btn link" id="recover" type="button">رمزم را فراموش کرده‌ام</button></section>
+</main>
+<main id="panel" class="workspace" hidden>
+ <aside class="side"><div class="who"><div id="avatar" class="avatar">م</div><div><strong id="who"></strong><small id="role"></small></div></div><nav id="nav" aria-label="بخش‌های پنل"></nav><div class="side-foot"><span class="dot"></span> محیط داخلی بک‌آفیس</div></aside>
+ <div class="workspace-body"><div id="panel-notice" class="notice" role="status" hidden></div><div id="view" aria-live="off"></div></div>
+</main>
+<footer class="footer" id="footer">MCPI · فضای داخلی تیم بک‌آفیس مفید</footer>
+<dialog id="dialog"><div class="dialog-head"><h2 id="dialog-title"></h2><button type="button" id="dialog-close" class="btn icon" aria-label="بستن">×</button></div><div id="dialog-notice" class="notice" role="status" hidden></div><div id="dialog-body"></div></dialog>
+</body></html>
